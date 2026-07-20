@@ -1,0 +1,560 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Clone</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+
+        <a class="navbar-brand text-primary fw-bold" href="#">
+            Flipkart
+        </a>
+
+        <form class="d-flex w-50">
+            <input class="form-control me-2" type="search" placeholder="Search Products">
+            <button class="btn btn-primary">
+                <i class="bi bi-search"></i>
+            </button>
+        </form>
+
+        <ul class="navbar-nav ms-auto">
+
+            <button class="btn btn-light"
+        data-bs-toggle="modal"
+        data-bs-target="#loginModal">
+        Login
+        </button>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    <i class="bi bi-cart"></i> Cart
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+</nav>
+
+{% comment %}  end navbar {% endcomment %}
+
+
+ 
+<div class="container bg-white mt-3 rounded shadow-sm py-3">
+
+    <div class="row text-center">
+
+        <div class="col">
+            <i class="bi bi-phone fs-1 text-primary"></i>
+            <p class="mt-2 fw-semibold">Mobiles</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-bag fs-1 text-danger"></i>
+            <p class="mt-2 fw-semibold">Fashion</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-laptop fs-1 text-success"></i>
+            <p class="mt-2 fw-semibold">Electronics</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-house-door fs-1 text-warning"></i>
+            <p class="mt-2 fw-semibold">Home</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-tv fs-1 text-info"></i>
+            <p class="mt-2 fw-semibold">Appliances</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-airplane fs-1 text-secondary"></i>
+            <p class="mt-2 fw-semibold">Flights</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-heart fs-1 text-danger"></i>
+            <p class="mt-2 fw-semibold">Beauty</p>
+        </div>
+
+        <div class="col">
+            <i class="bi bi-cart4 fs-1 text-success"></i>
+            <p class="mt-2 fw-semibold">Grocery</p>
+        </div>
+
+    </div>
+
+    {% comment %}  end categories {% endcomment %}
+
+
+
+
+</div>
+
+
+<div class="container-fluid mt-4">
+
+    <div class="bg-white p-3 shadow rounded">
+
+        <!-- Heading -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+
+            <h3 class="fw-bold">
+                Best Deals
+            </h3>
+
+            <button class="btn btn-primary">
+                View All
+            </button>
+
+        </div>
+
+        <!-- Products -->
+        <div class="row text-center">
+
+            <!-- Product 1 -->
+            <div class="col-md-2 col-6 mb-4">
+
+    <div class="card border-0">
+
+        <img src="{% static 'images/iphone.png' %}"
+             class="card-img-top p-3"
+             alt="iphone">
+
+        <div class="card-body">
+
+            <h6>iPhone 16</h6>
+
+            <p class="text-success fw-bold">
+                ₹79,999
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+            <!-- Product 2 -->
+            <div class="col-md-2 col-6 mb-4">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/samsung s24.png' %}"
+                         class="card-img-top p-3"
+                         alt="samsung s24">
+
+                    <div class="card-body">
+
+                        <h6>Samsung S25</h6>
+
+                        <p class="text-success fw-bold">
+                            ₹69,999
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-2 col-6 mb-4">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/realme.png' %}"
+                         class="card-img-top p-3"
+                         alt="realme">
+
+                    <div class="card-body">
+
+                        <h6>Realme</h6>
+
+                        <p class="text-success fw-bold">
+                            ₹22,999
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-2 col-6 mb-4">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/oneplus.png' %}"
+                         class="card-img-top p-3"
+                         alt="OnePlus">
+
+                    <div class="card-body">
+
+                        <h6>OnePlus</h6>
+
+                        <p class="text-success fw-bold">
+                            ₹34,999
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-2 col-6 mb-4">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/boat.png' %}"
+                         class="card-img-top p-3"
+                         alt="boat">
+
+                    <div class="card-body">
+
+                        <h6>Boat Earbuds</h6>
+
+                        <p class="text-success fw-bold">
+                            ₹1,499
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-md-2 col-6 mb-4">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/smart watch.png' %}"
+                         class="card-img-top p-3"
+                         alt="smart watch">
+
+                    <div class="card-body">
+
+                        <h6>Smart Watch</h6>
+
+                        <p class="text-success fw-bold">
+                            ₹2,999
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid mt-4">
+
+    <div class="bg-white p-3 shadow rounded">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+
+            <h3 class="fw-bold">Top Offers</h3>
+
+            <button class="btn btn-primary">
+                View All
+            </button>
+
+        </div>
+
+        <div class="row text-center">
+
+            <!-- Product 1 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/laptop.png' %}"
+                         class="card-img-top p-3"
+                         alt="laptop">
+
+
+                    <div class="card-body">
+
+                        <h6>HP Laptop</h6>
+
+                        <p class="text-success fw-bold">
+                            Up to 40% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+                        <img src="{% static 'images/tv.png' %}"
+                         class="card-img-top p-3"
+                         alt="tv">
+
+
+                    <div class="card-body">
+
+                        <h6>Smart TV</h6>
+
+                        <p class="text-success fw-bold">
+                            Up to 60% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/shose.png' %}"
+                         class="card-img-top p-3"
+                         alt="shose">
+
+                    <div class="card-body">
+
+                        <h6>shose</h6>
+
+                        <p class="text-success fw-bold">
+                            
+                             Min 75% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/mackup.png' %}"
+                         class="card-img-top p-3"
+                         alt="mackup">
+
+                    <div class="card-body">
+
+                        <h6>mackup</h6>
+
+                        <p class="text-success fw-bold">
+                            Min 50% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+
+                    <img src="{% static 'images/sadi.png' %}"
+                         class="card-img-top p-3"
+                         alt="sadi">
+
+                    <div class="card-body">
+
+                        <h6>sadi</h6>
+
+                        <p class="text-success fw-bold">
+                            
+                             Min 50% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-lg-2 col-md-4 col-6 mb-3">
+
+                <div class="card border-0">
+
+                    
+                <img src="{% static 'images/tshirts.png' %}"
+                         class="card-img-top p-3"
+                         alt="tshirts">
+
+                
+                    <div class="card-body">
+
+                        <h6>tshirts</h6>
+
+                        <p class="text-success fw-bold">
+                            Up to 35% Off
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+<footer class="bg-dark text-white mt-5">
+
+    <div class="container py-5">
+
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-lg-3 col-md-6">
+
+                <h5 class="text-warning">ABOUT</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Press</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Help -->
+            <div class="col-lg-3 col-md-6">
+
+                <h5 class="text-warning">HELP</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="text-white text-decoration-none">Payments</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Shipping</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Cancellation</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Policy -->
+            <div class="col-lg-3 col-md-6">
+
+                <h5 class="text-warning">GROUP COMPANIES</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="text-white text-decoration-none">myntra</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">cleartripy</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">shopsy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Social -->
+            <div class="col-lg-3 col-md-6">
+
+                <h5 class="text-warning">SOCIAL</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#" class="text-white text-decoration-none">Facebook</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Instagram</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Twitter</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">YouTube</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Flipkart Clone | Created using Django & Bootstrap 5
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

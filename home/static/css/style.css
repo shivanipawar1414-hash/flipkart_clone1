@@ -1,0 +1,38 @@
+body{
+    background:#f1f3f6;
+}
+
+.navbar-brand{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-link{
+    font-size:18px;
+}
+
+
+
+.col{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.col:hover{
+    transform:scale(1.05);
+}
+
+.col p{
+    font-size:15px;
+    margin-bottom:0;
+}
+
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
